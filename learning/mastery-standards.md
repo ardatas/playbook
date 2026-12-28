@@ -11,7 +11,7 @@ This is deliberately demanding. An undergraduate foundation should be deep in co
 - **L3 — implement and diagnose:** implement a nontrivial baseline from scratch, test it, diagnose realistic bugs and understand measured performance.
 - **L4 — research:** read relevant literature, identify a narrow unresolved question, design and execute a controlled experiment, independently validate the result and explain limitations.
 
-Target **L3 across the core stack; L4 in inference/performance and at least one distributed-training or evaluation question.** Do not call a topic mastered just because a lecture was watched. Use course exercises and independent closed-book work as evidence; academic assessments are authored by the student.
+Target **L3 across the core stack, including numerical computing and a practical compiler/runtime baseline; L4 in inference/performance and one complementary research question** (distributed training, compilers, numerics or evaluation). Do not call a topic mastered just because a lecture was watched. Use course exercises and independent closed-book work as evidence; academic assessments are authored by the student.
 
 ## 1. Mathematics and numerical analysis
 
@@ -46,7 +46,7 @@ Target **L3 for C/C++ and systems debugging, L2–3 for formal CS**.
 - Algorithms: complexity proofs and amortized analysis, graph algorithms, dynamic programming, hash tables, queues, heaps, sorting. Choose a data structure for an actual workload and derive its costs.
 - Theory: automata, grammars, decidability and complexity reductions (IN0011); recursion, induction, types, functional programming and invariants (IN0003). Understand what automated tools do and what they cannot guarantee.
 - OS: processes/threads, synchronization, scheduling, virtual memory, file and I/O paths; concurrency memory model, atomics, races, deadlocks, backpressure.
-- Compilers: lexical/parsing basics, intermediate representation and SSA, dataflow/liveness, dependence analysis, lowering, optimization, vectorization. IN2227 is a high-value additional elective, but if unavailable, implement a small IR and constant folding/dead-code pass.
+- Compilers and runtimes: lexical/parsing basics, intermediate representation and SSA, dataflow/liveness, dependence analysis, lowering, optimization, vectorization, fusion, memory planning and target-specific code generation. IN2227 is a high-value additional elective, not an extra degree requirement. Implement a small IR, a constant-folding/dead-code pass and a simple lowering to a CPU operator; test semantic equivalence, inspect generated assembly and explain the measured result. Explore LLVM or MLIR only after a minimal baseline is understood.
 
 **Mastery gate:** implement and debug a cache-sensitive numerical kernel in C++, with scalar and optimized paths, profiler evidence, sanitizers and a cost model. Independently solve new OS, algorithm and proof problems under timed conditions. Write a concurrent bounded queue and test race/deadlock behavior. A generated implementation that cannot be explained, modified or debugged is not mastery.
 

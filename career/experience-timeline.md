@@ -21,6 +21,6 @@ The roles are separate from academic credit and independent research projects. T
 | Winter 2027/28 | Numerics, Machine Learning, Advanced Architecture and Applied Regression | GPU kernels, model internals, inference and numerical correctness |
 | Summer 2028 | Theoretical Informatics, Modeling and Simulation, Markov Chains, Bachelor's Practical | Distributed training, communication performance, reliability and experimental evaluation |
 | Final bachelor stage | Thesis in a relevant supervised subject | Reproducible research, original technical contribution and direct-employment/graduate-study comparison |
-| After graduation | Direct systems work or research-oriented master's, depending on actual opportunity | Deepen inference performance, distributed training and verification |
+| After graduation | Direct systems work or research-oriented master's, depending on actual opportunity | Deepen inference performance, distributed computing, compiler/runtime optimization and verification |
 
 Future study, thesis and portfolio entries are intentions only, not confirmed work or offers. No proprietary or unpublished academic/employer artifacts should be committed to this repository. For the actual module sequence see [semester matrix](../academics/semester-matrix.md); for targets and evidence see [mastery standards](../learning/mastery-standards.md), [projects](../research/projects.md) and [graduate options](graduate-options.md).

@@ -9,7 +9,7 @@ For the required levels of depth, mastery tests and TUM modules supporting them,
 - **ML basics:** implement small models, understand backpropagation, optimizers and transformer attention. Understand where the compute and memory go before optimizing.
 - **Verification:** contracts, invariants, reference implementations, test generation, numerical error bounds and reproducibility.
 
-The focus is in-depth competence rather than memorizing many APIs.
+The focus is in-depth competence rather than memorizing many APIs. After the core sequence, use a small compiler/runtime or numerical optimization experiment as a technical extension: an IR and lowering pass with semantic-equivalence tests, or a numerical algorithm with a conditioning and performance study. Prefer a single extension that shares the current benchmark workload rather than starting unrelated projects. See the [technical specialization ranking](../career/technical-specializations.md).
 
 ## 12-week self-study sequence (after core exams)
 

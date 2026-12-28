@@ -26,6 +26,10 @@ What is the performance cost of more frequent checkpointing, and under what assu
 
 For an operator and a small set of precisions, where does performance optimization introduce unacceptable numerical deviations? Characterize inputs, compare against a reference, and define an explicit error criterion. Formal verification can be a separate extension if there is a suitable specification and supervisor.
 
+## Alternative D: compiler/runtime optimization for numerical workloads
+
+How does a specified lowering, tiling or fusion transformation affect data movement, runtime and numerical error for a small operator family? Build a trustworthy reference and compare matched inputs and precisions. This has direct AI relevance while remaining applicable to scientific computing and accelerator software. Scope the problem to one target and one transformation; do not rebuild a general compiler.
+
 ## Lab selection
 
 Start with TUM groups covering computer architecture, parallel systems, compilers, networking/distributed systems, machine learning and verification. The [CAPS teaching catalog](../academics/course-catalog.md) is a starting point for related practical experience; historical teaching topics are not current thesis vacancies. Review recent papers and available thesis topics directly with faculty.

@@ -48,6 +48,14 @@ Once the previous systems foundation is in place, simulate a workload with diffe
 
 **Deliverable:** experiment design, scheduling comparison and limitations. This is a potential thesis direction, not a prerequisite to graduate.
 
+## Optional research extension — compiler/runtime and numerical optimization
+
+**Question:** For a small numerical operator or expression graph, when does fusion or loop transformation improve execution, and what numerical differences does it introduce?
+
+Implement a small intermediate representation and a reference evaluator, then one transformation or lowering pass. Use a scalar or library baseline. Predict memory traffic and arithmetic cost; inspect generated code and measure comparable workloads. Check edge cases and numerical tolerances, including changed operation ordering. A CPU experiment is useful before moving to GPU code generation. An alternative is to study a numerically stable reduction or sparse solver and compare error, convergence and wall-clock time.
+
+**Deliverable:** a small compiler or numerical artifact, reference tests, controlled measurements and an explanation of limitations. Select this extension instead of another optional project, not as additional required coursework.
+
 ## Research opportunities
 
 Target research internships and labs doing HPC, accelerator software, distributed ML or reliable evaluation. Look for an identifiable mentor, a scoped experiment, access to the relevant compute, a realistic timeline and a chance to produce a report or contribution. Select based on scientific fit and eligibility, not just prestige. For public-source contributions, understand the project's benchmarks and review expectations before submitting changes.

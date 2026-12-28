@@ -1,6 +1,6 @@
 # Playbook
 
-A living academic and technical roadmap toward **AI systems and performance research engineering**, with inference infrastructure as the primary specialization, distributed training as a complementary focus, and evaluation and verification as a cross-cutting discipline.
+A living academic and technical roadmap toward **high-performance computing and AI systems research engineering**. Inference and systems performance remain the primary specialization, supported by distributed ML and parallel computing, compilers and runtimes, numerical computing and optimization, and rigorous evaluation and verification.
 
 The goal is not to collect frameworks. It is to understand why systems are fast, slow, reliable or incorrect, and to demonstrate that understanding with reproducible experiments.
 
@@ -8,7 +8,8 @@ The goal is not to collect frameworks. It is to understand why systems are fast,
 
 | Document | Purpose |
 | --- | --- |
-| [Frontier-lab hiring signals](career/frontier-lab-signals.md) | Roles, industry signals and a 2027–2030 outlook |
+| [Technical specialization ranking](career/technical-specializations.md) | 2029–2030 outlook, engineering depth and cross-industry transferability |
+| [Frontier-lab hiring signals](career/frontier-lab-signals.md) | The narrower frontier-lab perspective and hiring signals |
 | [Zettascale Computing](career/zettascale.md) | Hardware/software roles and relevant technical preparation |
 | [Experience and learning timeline](career/experience-timeline.md) | High-level experience and independent development goals |
 | [Graduate options](career/graduate-options.md) | Direct employment versus research-focused graduate study worldwide |
@@ -27,7 +28,7 @@ The goal is not to collect frameworks. It is to understand why systems are fast,
 
 ## North star
 
-Build and investigate systems that make modern AI models more efficient, scalable and trustworthy. Work across the hardware/software boundary: numerical algorithms, memory hierarchy, compilers, parallel and distributed runtimes, training and serving infrastructure, and reliable measurement.
+Build and investigate systems that make modern AI workloads more efficient, scalable and trustworthy. Work across the hardware/software boundary: numerical algorithms, memory hierarchy, compilers, parallel and distributed runtimes, training and serving infrastructure, and reliable measurement. Develop expertise that also transfers to scientific computing, accelerator software and other technically demanding systems outside frontier AI laboratories.
 
 Start with fundamental coursework. Build one substantial systems project at a time, validate the results, and write down what failed as well as what worked. Aim for contributions to research software and a research internship or supervised thesis rather than a collection of unrelated demos.
 

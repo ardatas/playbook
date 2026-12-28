@@ -1,6 +1,6 @@
 # Frontier AI labs: technical roles and 2027–2030 outlook
 
-Research snapshot: December 28, 2026. These public postings illustrate technical demand, not a census of hiring or an assurance that any vacancy remains open. The ordering below is an informed forecast, not measured future headcount.
+Research snapshot: December 28, 2026. These public postings illustrate technical demand, not a census of hiring or an assurance that any vacancy remains open. The ordering below is an informed forecast, not measured future headcount. For the selected broader technical direction and cross-industry transferability, see the [2029–2030 specialization ranking](technical-specializations.md). The inference and distributed training priorities remain intact.
 
 ## 1. Inference systems and performance engineering
 
