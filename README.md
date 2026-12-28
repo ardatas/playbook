@@ -10,6 +10,8 @@ The goal is not to collect frameworks. It is to understand why systems are fast,
 | --- | --- |
 | [Frontier-lab hiring signals](career/frontier-lab-signals.md) | Roles, industry signals and a 2027–2030 outlook |
 | [Zettascale Computing](career/zettascale.md) | Hardware/software roles and relevant technical preparation |
+| [Experience and learning timeline](career/experience-timeline.md) | High-level experience and independent development goals |
+| [Graduate options](career/graduate-options.md) | Direct employment versus research-focused graduate study worldwide |
 | [TUM curriculum](academics/curriculum.md) | Degree structure and module inventory |
 | [Bachelor's program plan](academics/degree-plan.md) | Semester sequence, alternatives and prerequisites |
 | [Complete semester matrix](academics/semester-matrix.md) | Every degree module, category, nominal ECTS and timing |

@@ -85,3 +85,5 @@ The extended schedule preserves room for research and realistic examination prep
 | Thesis stage | One research hypothesis, one method, defensible results | Reproducible thesis artifacts subject to supervisor approval |
 
 The planned projects are proposals, not claims of work completed. See [research projects](../research/projects.md).
+
+For the high-level [experience and learning timeline](../career/experience-timeline.md), and the post-bachelor decision between direct engineering work and [graduate study](../career/graduate-options.md), see the career section.
