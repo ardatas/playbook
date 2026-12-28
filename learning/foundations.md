@@ -1,5 +1,7 @@
 # Learning sequence
 
+For the required levels of depth, mastery tests and TUM modules supporting them, see [technical mastery standards](mastery-standards.md).
+
 ## Fundamentals first
 
 - **Mathematics:** linear algebra (matrix products, eigenvalues, norms), calculus and gradients, probability and statistics (expectations, variance, uncertainty), numerical conditioning, rounding, stable computation and optimization.

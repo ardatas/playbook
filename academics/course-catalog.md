@@ -20,9 +20,9 @@ Use the [official course publication information](https://www.cit.tum.de/en/cit/
 | Alternative | IN2346 Introduction to Deep Learning | 6 | [Historical course](https://dvl.cit.tum.de/teaching/i2dl-ss22/) |
 | Math application subject | IN2366 Modeling and Simulation | 9 | Confirm analysis-focused variant |
 | Math application subject | MA2404 Markov Chains | 6 | [Module description](https://academics.nat.tum.de/org/mh/details/mod/MA2404); expected summer pattern |
-| Math application subject | MA3409 Applied Regression | 6 | Confirm prerequisite statistics and R |
+| Math alternative (evaluation) | MA3409 Applied Regression | 6 | Confirm prerequisite statistics and R |
 | Math alternative | CIT5130002 Data Science and Statistical Thinking | 6 | Verify application-subject recognition |
-| Math alternative | MA3503 Nonlinear Optimization | 6 | Verify prerequisites and recognition |
+| Math application subject | MA3503 Nonlinear Optimization | 6 | Verified in 2024 subject tree, historical winter pattern; verify prerequisites and offering |
 | Math alternative | MA2012 Introduction to Optimization | 9 | Larger elective; verify allocation |
 
 ## Practical and advanced choices
@@ -36,3 +36,5 @@ Use the [official course publication information](https://www.cit.tum.de/en/cit/
 ## When listings open
 
 For each candidate record the current semester, module code, language, prerequisites, exam date, registration/matching deadline, credit category, and conflicts. Keep a second choice for limited-capacity classes. Check examination availability separately from lecture publication, especially where summer research could conflict. Confirm with the academic adviser rather than infer an entitlement from a prior edition.
+
+See [complete semester matrix](semester-matrix.md) and [application subject](application-subject.md) for the recommended degree allocation and Chip Design comparison.

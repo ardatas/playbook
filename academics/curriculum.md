@@ -55,4 +55,4 @@ This is a course inventory, not a transcript or statement of credit completion.
 
 For the compulsory mathematics and informatics blocks, use the official curriculum assignment of each module rather than its department prefix. The remaining categories and recommended elective choices are in the [degree plan](degree-plan.md).
 
-Mathematics is the preferred [application subject](https://www.cit.tum.de/en/cit/studium/studiengaenge/bachelor-informatik/anwendungsfaecher/); confirm formal selection and assigned credits in the degree tree before relying on it. No double-counting between categories.
+Mathematics is the preferred [application subject](https://www.cit.tum.de/en/cit/studium/studiengaenge/bachelor-informatik/anwendungsfaecher/); confirm formal selection and assigned credits in the degree tree before relying on it. No double-counting between categories. See the [complete semester matrix](semester-matrix.md) and [subject comparison](application-subject.md).
