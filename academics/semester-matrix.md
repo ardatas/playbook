@@ -26,7 +26,7 @@ See the [official cohort study plan](https://www.cit.tum.de/en/cit/studium/studi
 | 4 — SoSe 2027 | IN0018 | Discrete Probability Theory | Mathematics core | 6 |
 | 4 — SoSe 2027 | IN2147 | Parallel Programming | CS elective | 5 |
 | 5 — WiSe 2027/28 | IN2064 | Machine Learning | CS elective | 8 |
-| 5 — WiSe 2027/28 | MA3503 | Nonlinear Optimization (conditional on prerequisites; MA3409 alternative) | Mathematics application subject | 6 |
+| 5 — WiSe 2027/28 | MA3409 | Applied Regression | Mathematics application subject | 6 |
 | 6 — SoSe 2028 | IN0011 | Theoretical Informatics | CS core | 8 |
 | 6 — SoSe 2028 | IN2366 | Modeling and Simulation (Analysis focus) | Mathematics application subject | 9 |
 | 6 — SoSe 2028 | MA2404 | Markov Chains | Mathematics application subject | 6 |
@@ -58,11 +58,13 @@ The 181 nominal ECTS are the sum of unique modules, not personal credit totals. 
 | Term | Working module sequence (conditional) | Nominal workload if all listed requirements are needed |
 | --- | --- | ---: |
 | SoSe 2027 | MA0901, IN0003, IN0010, IN0018, IN2147 | 30 |
-| WiSe 2027/28 | IN0042, IN0019, IN2076, IN2064, MA3503 or MA3409 | 31 |
+| WiSe 2027/28 | IN0042, IN0019, IN2076, IN2064, MA3409 | 31 |
 | SoSe 2028 | IN0011, IN2366, MA2404, IN0012 | 33 |
 | WiSe 2028/29 | Thesis plus general studies if outstanding | 18 |
 
 These are alternative timing windows for requirements in the first table, **not additional ECTS**. Choose only the courses still needed, and confirm offerings before committing. A strong six-semester finish would bring forward the lab and general studies and reserve the last semester for the thesis and a manageable set of remaining requirements; the extended plan is the fallback if that is not feasible. Do not commit to a full-time summer research internship until exam/lab dates and degree milestones are compatible.
+
+See [mathematics progression](mathematics-path.md) for the chosen 21-ECTS subject and prerequisites.
 
 General studies example: [CAPS Existenzgründung](https://www.ce.cit.tum.de/caps/lehre/sommersemester-26/seminare/existenzgruendung-ueberfachliche-grundlagen/) (4 nominal ECTS) and SZ1101 (2 nominal ECTS according to [program guidelines](https://www.cit.tum.de/en/cit/studium/studiengaenge/bachelor-informatik/)). Prefer a recognized scientific writing or research ethics option if an appropriate one is available. The first example is a summer historical listing, so take it in a summer window, not necessarily the final winter.
 

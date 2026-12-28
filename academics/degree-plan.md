@@ -32,9 +32,9 @@ Optional alternative: bring Theoretical Informatics forward if timetable and wor
 | Numerical Programming (IN0019) | 6 |
 | Advanced Computer Architecture (IN2076) | 6 |
 | Machine Learning (IN2064) | 8 |
-| Nonlinear Optimization (MA3503, subject; MA3409 alternative if prerequisites or schedule require) | 6 |
+| Applied Regression (MA3409, math subject) | 6 |
 
-This is a maximum candidate set of 31 ECTS with these choices. Retain the three current modules only where required. Complete calculus/linear algebra and introductory optimization before advanced optimization; if MA3503 is unsuitable, choose regression after probability and R preparation. If space is freed by earlier completion, bring general education or the practical course forward after checking eligibility and workload.
+This is a maximum candidate set of 31 ECTS with these choices. Retain the three current modules only where required. Complete probability and R preparation before Applied Regression. Study introductory optimization alongside numerical and ML foundations rather than attempting an advanced optimization course prematurely. If space is freed by earlier completion, bring general education or the practical course forward after checking eligibility and workload.
 
 Research focus: controlled GPU kernel benchmarks and a small transformer inference experiment. Start a literature review for a narrowly scoped thesis.
 
@@ -62,7 +62,7 @@ Prefer to distribute general education earlier. The thesis normally has a four-m
 
 **Informatics electives:** Parallel Programming (5) + Advanced Computer Architecture (6) + Machine Learning (8) = 19 nominal ECTS, subject to correct category assignment. This is intentionally a focused selection rather than a list of every advanced AI module. If Advanced Computer Architecture cannot count, choose Compiler Construction (5) or Parallel Program Engineering (5) for an 18-ECTS alternative with Machine Learning and Parallel Programming. Confirm exact eligibility and avoid mutually exclusive modules. Compiler Construction is the strongest optional next choice for runtime/compiler research; Introduction to Deep Learning is another useful choice if feasible. Do not take additional electives just to fill a portfolio.
 
-**Mathematics application subject:** Modeling and Simulation (9) + Markov Chains (6) + Nonlinear Optimization (MA3503, 6) = 21, conditional on optimization prerequisites and availability. Applied Regression (MA3409, 6) is the first alternative and especially strong for evaluation. See [subject analysis](application-subject.md) for the actual TUM curriculum comparison and [semester matrix](semester-matrix.md) for the complete unique module allocation.
+**Mathematics application subject:** Modeling and Simulation (9) + Markov Chains (6) + Applied Regression (6) = 21. Regression in semester 5 follows linear algebra, probability and R; semester 6 simulation and Markov follow core Analysis, Linear Algebra, Probability and Numerical Programming. See the [mathematics progression](mathematics-path.md). See [subject analysis](application-subject.md) for the actual TUM curriculum comparison and [semester matrix](semester-matrix.md) for the complete unique module allocation.
 
 **General education:** choose approved offerings totaling at least 6 ECTS. Prefer scientific writing, research ethics, presentation or technical communication. An example if recognized and available is the four-credit [CAPS entrepreneurship course](https://www.ce.cit.tum.de/caps/lehre/sommersemester-26/seminare/existenzgruendung-ueberfachliche-grundlagen/) and a recognized two-credit communication course. Verify assignments rather than assume eligibility.
 

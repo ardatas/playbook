@@ -14,6 +14,7 @@ The goal is not to collect frameworks. It is to understand why systems are fast,
 | [Bachelor's program plan](academics/degree-plan.md) | Semester sequence, alternatives and prerequisites |
 | [Complete semester matrix](academics/semester-matrix.md) | Every degree module, category, nominal ECTS and timing |
 | [Application subject](academics/application-subject.md) | Mathematics vs. Electrical Engineering (Chip Design) |
+| [Mathematics progression](academics/mathematics-path.md) | Chosen 21-ECTS basket, prerequisite sequence and mastery gates |
 | [Course catalog](academics/course-catalog.md) | Candidate modules, sources and availability checks |
 | [Learning foundations](learning/foundations.md) | Skills, resources, and a staged learning path |
 | [Technical mastery standards](learning/mastery-standards.md) | Required depth, derivations, implementations and assessment gates |

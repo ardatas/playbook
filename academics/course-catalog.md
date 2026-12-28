@@ -20,9 +20,9 @@ Use the [official course publication information](https://www.cit.tum.de/en/cit/
 | Alternative | IN2346 Introduction to Deep Learning | 6 | [Historical course](https://dvl.cit.tum.de/teaching/i2dl-ss22/) |
 | Math application subject | IN2366 Modeling and Simulation | 9 | Confirm analysis-focused variant |
 | Math application subject | MA2404 Markov Chains | 6 | [Module description](https://academics.nat.tum.de/org/mh/details/mod/MA2404); expected summer pattern |
-| Math alternative (evaluation) | MA3409 Applied Regression | 6 | Confirm prerequisite statistics and R |
+| Math application subject | MA3409 Applied Regression | 6 | Confirm prerequisite statistics and R |
 | Math alternative | CIT5130002 Data Science and Statistical Thinking | 6 | Verify application-subject recognition |
-| Math application subject | MA3503 Nonlinear Optimization | 6 | Verified in 2024 subject tree, historical winter pattern; verify prerequisites and offering |
+| Math stretch option (not selected) | MA3503 Nonlinear Optimization | 6 | Verified in 2024 subject tree, historical winter pattern; verify prerequisites and offering |
 | Math alternative | MA2012 Introduction to Optimization | 9 | Larger elective; verify allocation |
 
 ## Practical and advanced choices

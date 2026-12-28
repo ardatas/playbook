@@ -1,6 +1,6 @@
 # Application subject (Anwendungsfach): mathematics or electrical engineering?
 
-TUMonline curriculum version 2024 was inspected on 28 December 2026. Exactly one application subject is required. This document proposes mathematics; it does not represent a formal selection or enrollment. See [TUM's application subject rules](https://www.cit.tum.de/en/cit/studium/studiengaenge/bachelor-informatik/anwendungsfaecher/).
+TUMonline curriculum version 2024 was inspected on 28 December 2026. Exactly one application subject is required. Mathematics is the agreed planning direction; this does not represent a formal TUMonline selection or enrollment. See [TUM's application subject rules](https://www.cit.tum.de/en/cit/studium/studiengaenge/bachelor-informatik/anwendungsfaecher/).
 
 ## Recommendation: Mathematics, with a deliberate hardware track
 
@@ -10,12 +10,10 @@ For inference systems and distributed training research, rigorous applied mathem
 | --- | ---: | --- |
 | IN2366 Modeling and Simulation (analysis focus, compulsory) | 9 | State assumptions, discretize a model, control numerical error, and validate simulation against a reference |
 | MA2404 Markov Chains (elective, typical summer) | 6 | Derive transition probabilities, reason about stationarity/convergence and connections to stochastic processes and RL |
-| MA3503 Nonlinear Optimization (elective, typical winter) | 6 | Derive gradient/Hessian methods, reason about convexity and convergence, and implement methods; first confirm required optimization foundations |
+| MA3409 Applied Regression (elective, planned winter) | 6 | Design sound experiments, estimate effects and uncertainty, validate model assumptions |
 | **Total** | **21** | 9 compulsory + 12 electives |
 
-MA3503 was present as a six-credit option in the applicable TUMonline mathematics tree, and the current-cohort public page also lists it. This is the more ambitious choice for training-systems research; it is not permission to skip introductory optimization. Prepare linear/convex optimization, gradients/Hessians, constrained optimization and convergence basics; if the offering or prerequisites make MA3503 impractical, replace it with **MA3409 Applied Regression (6)**, which is listed and requires probability foundations and R. Regression is an excellent option for evaluation and experiment design rather than a weaker general course. CIT5130002 Data Science and Statistical Thinking (6, summer) is another recognized option to investigate. In the optimization path, still learn statistical estimation, confidence intervals, paired experiments and model evaluation outside the credit basket.
-
-MA2012 Introduction to Optimization is a useful foundational course (9 ECTS) if approved and feasible, but it does not fit the exact 6+6 elective allocation. Do not take incompatible equivalents or count core Numerical Programming a second time.
+**Selected planning path:** Applied Regression in WiSe 2027/28 after probability and R preparation; Markov Chains and Modeling and Simulation in SoSe 2028 after the mathematical/numerical core. This basket is explicitly listed in the [2024 examination regulations, Annex 2](https://www.tum.de/fileadmin/user_upload_87/ga32lom/BA_IN_27.08.2024-2024-061_Neufassung_.pdf#page=15). See [mathematics progression](mathematics-path.md) for the term-by-term dependencies and mastery gates. Advanced nonlinear optimization remains a useful candidate for later study, not a required part of this basket. MA2012 Introduction to Optimization is the more natural first formal optimization module if extra capacity and recognition are verified. No double-counting with Numerical Programming.
 
 ## Alternative: Electrical Engineering, Chip Design specialization
 
