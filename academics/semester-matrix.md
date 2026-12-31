@@ -35,7 +35,7 @@ See the [official cohort study plan](https://www.cit.tum.de/en/cit/studium/studi
 | 7 — WiSe 2028/29 | General studies candidate | Existenzgründung (CAPS; preferably take earlier when offered) | General studies | 4 |
 | 7 — WiSe 2028/29 | SZ1101 | Intercultural Communication (prefer earlier; verify current recognition) | General studies | 2 |
 
-Seven terms is the conservative sequencing target; move requirements forward when feasible, including general studies and an earlier practical. Earlier coursework is shown according to its curricular home; the actual adaptive schedule may differ. Do not register twice for a requirement fulfilled already. The prior 2026/27 module set is not an instruction to attempt every assessment at once.
+Seven terms is the conservative sequencing target; move requirements forward when feasible, including general studies and an earlier practical. The practical is shown in semester 6 as the fallback; when prerequisite readiness, matching and examination workload permit, prefer semester 5. Earlier coursework is shown according to its curricular home; the actual adaptive schedule may differ. Do not register twice for a requirement fulfilled already. The prior 2026/27 module set is not an instruction to attempt every assessment at once.
 
 ## Category reconciliation
 
@@ -62,7 +62,14 @@ The 181 nominal ECTS are the sum of unique modules, not personal credit totals. 
 | SoSe 2028 | IN0011, IN2366, MA2404, IN0012 | 33 |
 | WiSe 2028/29 | Thesis plus general studies if outstanding | 18 |
 
-These are alternative timing windows for requirements in the first table, **not additional ECTS**. Choose only the courses still needed, and confirm offerings before committing. A strong six-semester finish would bring forward the lab and general studies and reserve the last semester for the thesis and a manageable set of remaining requirements; the extended plan is the fallback if that is not feasible. Do not commit to a full-time summer research internship until exam/lab dates and degree milestones are compatible.
+These are alternative timing windows for requirements in the first table, **not additional ECTS**.
+
+| Earlier practical scenario (conditional) | Nominal workload |
+| --- | ---: |
+| WiSe 2027/28: IN2064 + MA3409 + IN0012, if the three listed carryover candidates are no longer outstanding | 24 |
+| SoSe 2028: IN0011 + IN2366 + MA2404, if IN0012 was completed earlier | 23 |
+
+Do not add the practical to the full 31-ECTS carryover candidate set. Partial carryover requires individualized rebalancing. Module inventory, category totals and the 181 nominal unique ECTS remain unchanged. Choose only the courses still needed, and confirm offerings before committing. A strong six-semester finish would bring forward the lab and general studies and reserve the last semester for the thesis and a manageable set of remaining requirements; the extended plan is the fallback if that is not feasible. Do not commit to a full-time summer research internship until exam/lab dates and degree milestones are compatible.
 
 See [mathematics progression](mathematics-path.md) for the chosen 21-ECTS subject and prerequisites.
 
@@ -78,4 +85,4 @@ General studies example: [CAPS Existenzgründung](https://www.ce.cit.tum.de/caps
 | EI00120 Digitaltechnik (5) | Winter, if permitted as additional/audited study | Digital design; not assumed to be a mathematics-track degree credit |
 | EI0690 Entwurf digitaler Systeme mit VHDL und System C (5) | After digital logic, if the course permits additional/audit participation | Hardware description and verification; not assumed to be degree credit |
 
-CAPS FPGA practical can give a formal TUM-first hardware route even with the Mathematics application subject. Compiler Construction is the highest-priority extra CS course after securing the required degree modules; if Advanced Computer Architecture cannot count, Parallel Programming + Machine Learning + Compiler Construction = 18 ECTS.
+CAPS FPGA practical can give a formal TUM-first hardware route even with the Mathematics application subject. Compiler Construction is the highest-priority optional CS course for compiler/runtime depth, while Introduction to Deep Learning is the alternative first choice for a supervised pretraining/model-research focus, subject to eligibility and available capacity; if Advanced Computer Architecture cannot count, Parallel Programming + Machine Learning + Compiler Construction = 18 ECTS.

@@ -27,7 +27,7 @@ Use the [official course publication information](https://www.cit.tum.de/en/cit/
 
 ## Practical and advanced choices
 
-- [Experimental Evaluation of Modern HPC Architectures and Accelerators (SoSe 2026)](https://www.ce.cit.tum.de/en/caps/lehre/sommersemester-26/praktika/praktikum-evaluierung-moderner-hpc-architekturen-und-beschleuniger/): first choice for measurement and accelerator research.
+- [Experimental Evaluation of Modern HPC Architectures and Accelerators (SoSe 2026)](https://www.ce.cit.tum.de/en/caps/lehre/sommersemester-26/praktika/praktikum-evaluierung-moderner-hpc-architekturen-und-beschleuniger/): first choice for measurement and accelerator research. Also offered in [WiSe 2026/27](https://www.ce.cit.tum.de/caps/lehre/wintersemester-26-27/praktika/praktikum-evaluierung-moderner-hpc-architekturen-und-beschleuniger/) as bachelor IN0012, with Linux/C, architecture and benchmarking preparation expected. Prioritize a feasible WiSe 2027/28 matching opportunity; retain SoSe 2028 fallback. Neither future offering is yet confirmed.
 - Efficient Programming of Multicore Processors/Supercomputers: alternative if offered and assigned to IN0012.
 - [Accelerating CNNs Using Programmable Logic (SoSe 2026)](https://www.ce.cit.tum.de/en/caps/lehre/sommersemester-26/praktika/accelerating-convolutional-neural-networks-using-programmable-logic/): more hardware-focused alternative; confirm RTL and tool access.
 - [Parallel Programming Systems (WiSe 2026/27)](https://www.ce.cit.tum.de/en/caps/lehre/wintersemester-26-27/vorlesungen/parallel-programming-systems/): valuable advanced content; check bachelor-credit eligibility before choosing.
