@@ -62,6 +62,8 @@ TUM foundation: IN0009 Operating Systems; IN0010 Networks and Distributed System
 - Distributed reliability: partial failures, retries/idempotence, consistency and ordering, checkpoint completeness, distributed traces and observability. Understand consensus and replication at L2; go deeper if relevant to the thesis.
 - Training systems: compute and activation memory accounting, DDP, FSDP/ZeRO concepts, tensor/pipeline parallelism, gradient accumulation, collective scheduling, mixed precision, input pipelines and checkpoint/restart.
 
+**Advanced training extension:** after DDP and collective semantics, study Megatron-style model parallelism (tensor/pipeline first; sequence, context and expert parallelism when relevant), communication/compute overlap, activation recomputation, FP8/BF16 tradeoffs and model FLOPs utilization (MFU). Derive expected per-device memory, collective traffic and step time; distinguish theoretical peak from measured achieved throughput. Validate mixed-precision output/gradient behavior and recovery before claiming a performance improvement. The [Hark hiring snapshot](../career/hark.md) motivates these as long-term research targets, not additional immediate prerequisites.
+
 **Mastery gate:** implement an MPI or equivalent all-reduce baseline and measure scaling; run a small fixed training task in single-process and multi-process modes. Keep global batch/update semantics equivalent, explain the difference between step time and achieved throughput, measure communication and checkpoint overhead. Show how an interruption affects consistency and verify resumed state with controlled seeds/tolerances. CPU simulations are useful but not evidence of multi-GPU performance.
 
 ## 5. ML internals and inference performance
@@ -84,7 +86,7 @@ Target **L3, with L4 optional thesis/research focus**.
 
 - Numerical correctness: independent oracle/reference, specified tolerances, randomized and edge case tests, rounding and non-associativity. Distinguish bitwise equality from justified numerical equivalence.
 - Formal correctness: specifications, invariant proofs, pre/postconditions, temporal properties and model-checking counterexamples. Write and check a small state-machine property; distinguish proofs from tests.
-- Empirical AI evaluation: sampling distributions, variance, confidence intervals, train/test leakage, grader validation, disagreement, measurement protocol, workload representativeness and limits of benchmark generalization.
+- Empirical AI evaluation: sampling distributions, variance, confidence intervals, train/test leakage, grader validation, disagreement, measurement protocol, workload representativeness and limits of benchmark generalization. For checkpoint comparisons, distinguish log-likelihood scoring from generation-based grading, pin dataset/prompt/decoder/grader versions, quantify prompt/format sensitivity, and use independent verification where possible.
 - Research integrity: null result and negative cases, matched workloads/hardware, version pinning, independent replication, artifact licensing and fixed experimental budgets. Define acceptance criteria before running comparisons.
 
 **Mastery gate:** produce a CI benchmark harness that checks correctness before speed claims. Show deliberately faulty variants detected by independent tests; evaluate measurement and grader reliability on a small manually checked set. Formal verification depth requires a suitable specification: do not claim empirical coverage proves all behavior.

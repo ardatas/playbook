@@ -22,7 +22,7 @@ Learn: transformer prefill/decode, GPU memory hierarchy, kernel fusion, KV cache
 - [Thinking Machines — Training Systems](https://thinkingmachines.ai/careers/research-engineer-infrastructure-training-systems/)
 - [Thinking Machines — RL Infrastructure Systems](https://thinkingmachines.ai/careers/research-engineer-infrastructure-rl-infra-systems/)
 
-Learn: network and storage bottlenecks, communication collectives, data/tensor/pipeline parallelism, memory sharding, mixed precision, observability, checkpoint/restart and reproducible learning curves. RL concepts matter for understanding rollout and reward workloads; mastering the systems is the initial priority.
+Learn: network and storage bottlenecks, communication collectives, data/tensor/pipeline parallelism, memory sharding, mixed precision, observability, checkpoint/restart and reproducible learning curves. A [December 31 Hark hiring snapshot](hark.md) reinforces this direction: learn model FLOPs utilization, communication/compute overlap, mixed-precision stability, evidence-driven multi-GPU scaling, and checkpoint recovery. Treat model-specific parallelism and large-cluster operations as advanced practice after a small verified baseline. RL concepts matter for understanding rollout and reward workloads; mastering the systems is the initial priority.
 
 ## 3. Evaluation and verification
 
@@ -32,6 +32,8 @@ Learn: network and storage bottlenecks, communication collectives, data/tensor/p
 - [Thinking Machines — Evaluation Platform Infrastructure](https://thinkingmachines.ai/careers/software-engineer-evaluation-platform-infra/)
 - [Anthropic — research on unintended model actions](https://www.anthropic.com/research/investigating-unintended-model-actions)
 - [Anthropic — training interventions](https://alignment.anthropic.com/training/interventions/)
+
+Hark also advertises roles in reproducible checkpoint evaluation, verified synthetic training data, and agent rollout infrastructure. See the [Hark analysis](hark.md) for role-specific requirements and learning evidence.
 
 Separate **empirical model evaluation** (sampling, grading, statistics, benchmark validity) from **formal verification** (specifications, proofs, model checking, invariants). Both are useful, but they are different disciplines. Systems correctness and numerical equivalence are especially good bridges.
 

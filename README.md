@@ -10,6 +10,7 @@ The goal is not to collect frameworks. It is to understand why systems are fast,
 | --- | --- |
 | [Technical specialization ranking](career/technical-specializations.md) | 2029–2030 outlook, engineering depth and cross-industry transferability |
 | [Frontier-lab hiring signals](career/frontier-lab-signals.md) | The narrower frontier-lab perspective and hiring signals |
+| [Hark technical hiring signals](career/hark.md) | Distributed training performance, pretraining evaluation, agent infrastructure and embedded AI |
 | [Zettascale Computing](career/zettascale.md) | Hardware/software roles and relevant technical preparation |
 | [Experience and learning timeline](career/experience-timeline.md) | High-level experience and independent development goals |
 | [Graduate options](career/graduate-options.md) | Direct employment versus research-focused graduate study worldwide |

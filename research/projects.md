@@ -30,7 +30,7 @@ Separate prefill and decode. Use an existing serving engine, for example vLLM or
 
 **Question:** When does parallel training stop scaling efficiently, and what is the cost of reliable checkpoint/restart?
 
-Use a tiny fixed model and dataset. Implement data parallelism with PyTorch DDP; CPU/Gloo is acceptable for learning, GPU/NCCL only with real hardware access. Maintain equivalent global batch size, seed and optimizer semantics. Measure throughput, step latency, communication overhead and scaling efficiency. Compare restored state after interruption to a continuous baseline using appropriate tolerances. Explore gradient accumulation or sharding only after the simple baseline is understood.
+Use a tiny fixed model and dataset. Implement data parallelism with PyTorch DDP; CPU/Gloo is acceptable for learning, GPU/NCCL only with real hardware access. Maintain equivalent global batch size, seed and optimizer semantics. Measure throughput, step latency, communication overhead and scaling efficiency. Compare restored state after interruption to a continuous baseline using appropriate tolerances. Explore gradient accumulation or sharding only after the simple baseline is understood. On approved accelerator hardware, compare measured model FLOPs utilization (MFU) and tokens/s against a stated FLOPs convention and precision-specific peak, then isolate one communication/compute-overlap or precision change. Model-parallel and expert-parallel experiments are later extensions, not evidence requirements for CPU/Gloo runs.
 
 **Deliverable:** scaling curves, communication timeline, checkpoint correctness tests, and a failure/recovery report. Distinguish hardware benchmarks from simulated results.
 
@@ -38,7 +38,7 @@ Use a tiny fixed model and dataset. Implement data parallelism with PyTorch DDP;
 
 **Question:** Can an independent evaluation harness detect when an optimized or distributed execution silently deviates from reference behavior?
 
-Use deterministic tasks and trusted reference implementation/independent oracles where possible. Write edge-case and randomized tests. Define correctness, tolerance, sampling strategy, and holdout inputs before running experiments; test for leakage and evaluator bugs. Report confidence intervals or variation across seeds for stochastic outcomes. For documentation or LLM evaluation, validate graders using manually checked examples and record disagreements.
+Use deterministic tasks and trusted reference implementation/independent oracles where possible. Write edge-case and randomized tests. Define correctness, tolerance, sampling strategy, and holdout inputs before running experiments; test for leakage and evaluator bugs. Report confidence intervals or variation across seeds for stochastic outcomes. For documentation or LLM evaluation, validate graders using manually checked examples and record disagreements. For a small checkpoint comparison, fix data, prompts, generation settings and evaluation budget, record log-likelihood and/or verified generation-based scores separately, measure variance across seeds, detect test contamination and compare confidence intervals.
 
 **Deliverable:** CI-ready evaluation harness, validation report and a catalog of observed failures. Formal guarantees require a formal specification and appropriate proof technique; empirical tests do not establish universal correctness.
 
@@ -46,7 +46,7 @@ Use deterministic tasks and trusted reference implementation/independent oracles
 
 Once the previous systems foundation is in place, simulate a workload with different request lengths and compare synchronous vs asynchronous scheduling. Study utilization, latency and policy-version staleness. Use a small toy learning system or synthetic requests and controlled, legitimate workloads. Avoid drawing frontier-scale training conclusions from a toy model.
 
-**Deliverable:** experiment design, scheduling comparison and limitations. This is a potential thesis direction, not a prerequisite to graduate.
+**Deliverable:** experiment design, scheduling comparison and limitations. A controlled agent-environment variant could use synthetic stateful tasks with isolated episodes, deterministic resets and a verifiable success oracle, then measure rollout throughput, resource contention, failure recovery and time-to-completion. This is a potential thesis direction, not a prerequisite to graduate. See [Hark hiring signals](../career/hark.md).
 
 ## Optional research extension — compiler/runtime and numerical optimization
 
